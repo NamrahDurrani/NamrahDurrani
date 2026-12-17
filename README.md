@@ -20,7 +20,7 @@ I build end-to-end systems with Python, FastAPI and Next.js, from data ingestion
 A five-agent pipeline that gives citation-based answers from agricultural PDFs, with OCR and Urdu / Roman Urdu support.
 `LangGraph` `LangChain` `ChromaDB` `BGE-M3` `BM25 + RRF` `MCP` `FastAPI` `React`
 
-**🔬 CerviGen: **
+**🔬 CerviGen:**
 Morphology-guided cross-attention for cervical cell classification (97.65% test accuracy, 97.04% macro F1), with an evidence-grounded report generator.
 `PyTorch` `U-Net` `Vision Transformer` `FastAPI` `Next.js`
 
